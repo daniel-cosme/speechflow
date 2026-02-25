@@ -1,0 +1,14 @@
+{
+    "name": "speech-therapy-saas",
+    "version": "0.1.0",
+    "description": "SpeechFlow - Terapia da Fala Pediátrica SaaS",
+    "scripts": {
+        "dev": "tailwindcss -i input.css -o style.css --watch",
+        "build:css": "tailwindcss -i input.css -o style.css --minify",
+        "build": "cargo build --release --features ssr",
+        "start": "cargo run --features ssr"
+    },
+    "devDependencies": {
+        "tailwindcss": "^4.2.0"
+    }
+}

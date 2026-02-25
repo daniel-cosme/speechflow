@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Mono:wght@400;500&display=swap');
+
+* {
+    @apply scroll-smooth;
+}
+
+html {
+    font-family: 'DM Sans', sans-serif;
+}
+
+body {
+    @apply bg-white text-slate-900;
+}
+
+/* Smooth animations */
+@keyframes shimmer {
+    0% {
+        background-position: 100% 0;
+    }
+
+    100% {
+        background-position: -100% 0;
+    }
+}
+
+.animate-pulse {
+    animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+@keyframes pulse {
+
+    0%,
+    100% {
+        @apply opacity-100;
+    }
+
+    50% {
+        @apply opacity-50;
+    }
+}
+
+/* Smooth transitions */
+button,
+a,
+input,
+select,
+textarea {
+    @apply transition-all duration-150;
+}
+
+/* Focus states */
+input:focus,
+select:focus,
+textarea:focus {
+    @apply outline-none ring-2 ring-blue-500 ring-offset-2;
+}
+
+/* Dark mode support (optional) */
+@media (prefers-color-scheme: dark) {
+    body {
+        @apply bg-slate-950 text-slate-50;
+    }
+}

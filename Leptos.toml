@@ -1,0 +1,21 @@
+[leptos]
+output-name = "speech_therapy_saas"
+site-root = "target/site"
+site-pkg-dir = "pkg"
+env = "DEV"
+
+[leptos.paths]
+src = "src"
+public = "public"
+
+[build]
+command = "cargo build --features ssr"
+command-windows = "cargo build --features ssr"
+
+[env.DEV]
+LEPTOS_ENV = "DEV"
+LEPTOS_HASH_FILES = "false"
+
+[env.PROD]
+LEPTOS_ENV = "PROD"
+LEPTOS_HASH_FILES = "true"

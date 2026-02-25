@@ -1,0 +1,11 @@
+
+Resumo dos erros do Leptos 0.8:
+
+1. App component - Html/Head/Body não compilam (falta children method)
+2. Routes - Type annotations needed nos view props
+3. Various import mismatches
+
+A solução é usar apenas Route component sem wrapping Html/Head/Body no App,
+e deixar isso para o Leptos.toml + index.html.
+
+Next step: Refactor App component para não usar Html/Head/Body.
